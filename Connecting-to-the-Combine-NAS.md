@@ -1,6 +1,8 @@
 Within the lab, we have a Networked Attached Server (NAS). This allows you to store large files for all your projects. We have 96TB of storage on our NAS called Combine. Combine is backed up on it's twin, Silo. It is a secure and redundant place to store all research data.
 
-1. The NAS is only accessible on a Conell VPN. You can connect to the proper VPN here: **ADD VPN directions**
+1. The NAS is only accessible on a Conell VPN. You can connect to the proper VPN here: https://it.cornell.edu/cuvpn
+
+2. When you connect to VPN make sure to add *@ct-vpn-acad* to your username (Ex: nm537@ct-vpn-acad)
 
 2. The NAS has a Gigabit Ethernet connection in our lab. At best you will get 100MB/s transfer speeds. These are usually only achievable when you are physically in CDR and connected to Ethernet. We recommend using Ethernet for most NAS work.
 
